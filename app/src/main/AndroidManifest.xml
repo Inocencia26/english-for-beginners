@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/lau"
+        android:label="@string/subtitle_text"
+        android:roundIcon="@drawable/lau"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.EnglishForBeginners"
+        tools:targetApi="31">
+        <activity
+            android:name=".Login"
+            android:exported="false" />
+        <activity
+            android:name=".sala"
+            android:exported="false" />
+        <activity
+            android:name=".los"
+            android:exported="false" />
+        <activity
+            android:name=".quizz"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".animals"
+            android:exported="false" />
+        <activity
+            android:name=".quiz"
+            android:exported="false" />
+        <activity
+            android:name=".body"
+            android:exported="false" />
+        <activity
+            android:name=".family"
+            android:exported="false" />
+        <activity
+            android:name=".school"
+            android:exported="false" />
+        <activity
+            android:name=".alphabetic"
+            android:exported="false" />
+        <activity
+            android:name=".Menumaster"
+            android:exported="false" />
+        <activity
+            android:name=".number"
+            android:exported="false" />
+    </application>
+
+</manifest>

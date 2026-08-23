@@ -1,0 +1,121 @@
+<resources>
+    <string name="inte"> Login</string>
+    <string name="username"> Username</string>
+    <string name="password"> Password</string>
+
+    <string name="title_text"> POLYGLOTTOS</string>
+    <string name="subtitle_text">ENGLISH FOR BEGINNERS</string>
+    <string name="get_start_button">GET START</string>
+    <string name="labarik">labarik</string>
+
+
+    <string name="menu_master">MENU MASTER</string>
+    <string name="alphabetic">ALPHABETIC</string>
+
+    <string name="number">NUMBER</string>
+
+    <string name="human_body">HUMAN BODY</string>
+    <string name="family">FAMILY</string>
+    <string name="school">SCHOOL</string>
+    <string name="animals">ANIMALS</string>
+    <string name="quiz">QUIZ</string>
+
+
+    <string name="al">A L P H A B E T I C</string>
+    <string name="a">A</string>
+    <string name="b">B</string>
+    <string name="c">C</string>
+    <string name="d">D</string>
+    <string name="e">E</string>
+    <string name="f">F</string>
+    <string name="g">G</string>
+    <string name="h">H</string>
+    <string name="i">I</string>
+    <string name="j">J</string>
+    <string name="k">K</string>
+    <string name="l">L</string>
+    <string name="m">M</string>
+    <string name="n">N</string>
+    <string name="o">O</string>
+    <string name="p">P</string>
+    <string name="q">Q</string>
+    <string name="r">R</string>
+    <string name="s">S</string>
+    <string name="t">T</string>
+    <string name="u">U</string>
+    <string name="v">V</string>
+    <string name="w">W</string>
+    <string name="x">X</string>
+    <string name="y">Y</string>
+    <string name="z">Z</string>
+
+
+    <string name="nu">N U M B E R</string>
+    <string name="ida">ONE</string>
+    <string name="rua">TWO</string>
+    <string name="tolu">THREE</string>
+    <string name="hat">FOUR</string>
+    <string name="lima">FIVE</string>
+    <string name="nen">SIX</string>
+    <string name="hitu">SEVEN</string>
+    <string name="walu">EIGHT</string>
+    <string name="sia">NINE</string>
+    <string name="mamuk">ZERO</string>
+
+
+    <string name="matan">EYES</string>
+    <string name="liman">HAND</string>
+    <string name="ain">FOOT</string>
+    <string name="ibun">MOUTH</string>
+    <string name="nehan">TOOTH</string>
+    <string name="nanal">TONGUE</string>
+    <string name="tilun">EAR</string>
+    <string name="inus">NOSE</string>
+
+
+    <string name="fa">F A M I L Y</string>
+    <string name="pai">FATHER</string>
+    <string name="mae">MOTHER</string>
+    <string name="bin">SISTER</string>
+    <string name="maun">BROTHER</string>
+    <string name="GRANDFATHER">GRANDFATHER</string>
+    <string name="avof">GRANDMOTHER</string>
+    <string name="tiu">UNCLE</string>
+    <string name="tia">AUNT</string>
+
+    <string name="sc">S C H O O L</string>
+    <string name="pasta">BACKPACK</string>
+    <string name="lapis">PENCIL</string>
+    <string name="buku">BOOK</string>
+    <string name="regua">RULER</string>
+    <string name="oras">TIME</string>
+    <string name="mundu">WORLD</string>
+    <string name="teso">SCISSORS</string>
+    <string name="ti">COMPASS</string>
+
+    <string name="an">A N I M A L S</string>
+    <string name="ikan">FISH</string>
+    <string name="asu">DOG</string>
+    <string name="manu">COCK</string>
+    <string name="fahi">PORK</string>
+    <string name="bibi">GOAT</string>
+    <string name="kuda">HORSE</string>
+    <string name="karau">BUFFALO</string>
+    <string name="lafaek">CROCODILE</string>
+    <string name="busa">CUT</string>
+    <string name="manuf">BIRD</string>
+    <string name="samea">SNAKE</string>
+    <string name="lekirauk">MONKEY</string>
+
+    <string name="qu">Q U I Z</string>
+    <string name="pe">P E R G U N T A S</string>
+    <string name="so">S O R R Y</string>
+    <string name="re">reload</string>
+    <string name="ne">next</string>
+    <string name="good">Good :</string>
+    <string name="done">Done</string>
+    <string name="wrong">Wrong :</string>
+    <string name="answer">Answer :</string>
+
+
+</resources>

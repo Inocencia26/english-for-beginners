@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#E8F5E9"
+    tools:context=".sala">
+
+
+    <ImageView
+        android:id="@+id/trophy_image_view"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:src="@drawable/wrong" />
+
+
+    <TextView
+        android:id="@+id/congratulations_text_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sorry! you can try again!"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#EB1031"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Teks Skor Akhir -->
+    <TextView
+        android:id="@+id/final_score_text_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="your Score: 0/0"
+        android:textSize="22sp"
+        android:textColor="#EB1031"
+        android:layout_marginBottom="32dp" />
+
+
+    <Button
+        android:id="@+id/back_to_home_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Try again"
+        android:backgroundTint="#EB1031"
+        android:textColor="@android:color/white"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:textSize="18sp"/>
+
+</LinearLayout>

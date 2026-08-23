@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".body">
+
+    <LinearLayout
+        android:id="@+id/boLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:orientation="vertical">
+
+        <TextView
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:layout_marginBottom="16dp"
+            android:background="#673AB7"
+            android:gravity="center"
+            android:padding="20dp"
+            android:text="@string/human_body"
+            android:textColor="#FFFFFF"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:rowCount="4"
+            android:padding="5dp"
+            >
+
+            <ImageView
+                android:id="@+id/ina"
+                android:layout_width="0dp"
+                android:layout_height="110dp"
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/matan"
+                android:src="@drawable/ina" />
+
+            <ImageView
+                android:id="@+id/o"
+                android:layout_width="0dp"
+                android:layout_height="110dp"
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/ibun"
+                android:src="@drawable/opra" />
+            <TextView
+                android:id="@+id/inat"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_marginBottom="16dp"
+                android:gravity="center"
+                android:text="@string/matan"
+                android:textStyle="bold"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/ot"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:gravity="center"
+                android:text="@string/ibun"
+                android:textStyle="bold"
+                android:textSize="20sp" />
+            <ImageView
+                android:id="@+id/ipil"
+                android:layout_width="0dp"
+                android:layout_height="110dp"
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/nanal"
+                android:src="@drawable/ipil" />
+
+            <ImageView
+                android:id="@+id/vahin"
+                android:layout_width="0dp"
+                android:layout_height="110dp"
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/nehan"
+                android:src="@drawable/vahin" />
+            <TextView
+                android:id="@+id/ipilt"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_marginBottom="16dp"
+                android:gravity="center"
+                android:text="@string/nanal"
+                android:textStyle="bold"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/vahint"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:gravity="center"
+                android:text="@string/nehan"
+                android:textStyle="bold"
+                android:textSize="20sp" />
+
+            <ImageView
+                android:id="@+id/mini"
+                android:layout_width="0dp"
+                android:layout_height="110dp"
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/inus"
+                android:src="@drawable/nose1" />
+
+
+            <ImageView
+                android:id="@+id/vali"
+                android:layout_width="0dp"
+                android:layout_height="110dp"
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/tilun"
+                android:src="@drawable/vali" />
+
+
+            <TextView
+                android:id="@+id/minit"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:gravity="center"
+                android:layout_marginBottom="16dp"
+                android:text="@string/inus"
+                android:textStyle="bold"
+                android:textSize="20sp" />
+            <TextView
+                android:id="@+id/valit"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:gravity="center"
+                android:text="@string/tilun"
+                android:textStyle="bold"
+                android:textSize="20sp" />
+
+
+            <ImageView
+                android:id="@+id/tana"
+                android:layout_width="0dp"
+                android:layout_height="110dp"
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/liman"
+                android:src="@drawable/hand" />
+
+            <ImageView
+                android:id="@+id/ia"
+                android:layout_width="0dp"
+                android:layout_height="110dp"
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/ain"
+                android:src="@drawable/foot" />
+            <TextView
+                android:id="@+id/tanat"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:gravity="center"
+                android:layout_marginBottom="16dp"
+                android:text="@string/liman"
+                android:textStyle="bold"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/iat"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:gravity="center"
+                android:text="@string/ain"
+                android:textStyle="bold"
+                android:textSize="20sp" />
+
+        </GridLayout>
+
+    </LinearLayout>
+
+</ScrollView>

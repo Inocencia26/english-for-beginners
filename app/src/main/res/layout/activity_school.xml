@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".school">
+
+    <LinearLayout
+        android:id="@+id/schoolLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:layout_marginBottom="16dp"
+            android:background="#673AB7"
+            android:gravity="center"
+            android:padding="20dp"
+            android:text="@string/sc"
+            android:textColor="#FFFFFF"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:rowCount="4"
+            android:padding="5dp"
+            >
+
+            <ImageView
+                android:id="@+id/sorot"
+                android:layout_width="0dp"
+                android:layout_height="110dp"
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/buku"
+                android:src="@drawable/buku" />
+
+            <ImageView
+                android:id="@+id/lapis"
+                android:layout_width="0dp"
+                android:layout_height="110dp"
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/lapis"
+                android:src="@drawable/lapis" />
+            <TextView
+                android:id="@+id/sorott"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_marginBottom="16dp"
+                android:gravity="center"
+                android:text="@string/buku"
+                android:textStyle="bold"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/lapiss"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:gravity="center"
+                android:text="@string/lapis"
+                android:textStyle="bold"
+                android:textSize="18sp" />
+            <ImageView
+                android:id="@+id/regua"
+                android:layout_width="0dp"
+                android:layout_height="110dp"
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/regua"
+                android:src="@drawable/regua" />
+
+            <ImageView
+                android:id="@+id/jam"
+                android:layout_width="0dp"
+                android:layout_height="110dp"
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/oras"
+                android:src="@drawable/oras" />
+            <TextView
+                android:id="@+id/reguaa"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_marginBottom="16dp"
+                android:gravity="center"
+                android:text="@string/regua"
+                android:textStyle="bold"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/jamm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:gravity="center"
+                android:text="@string/oras"
+                android:textStyle="bold"
+                android:textSize="18sp" />
+
+            <ImageView
+                android:id="@+id/mundu"
+                android:layout_width="0dp"
+                android:layout_height="110dp"
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/mundu"
+                android:src="@drawable/mundu" />
+            <ImageView
+                android:id="@+id/pasta"
+                android:layout_width="0dp"
+                android:layout_height="110dp"
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/pasta"
+                android:src="@drawable/pasta" />
+
+
+            <TextView
+                android:id="@+id/munduu"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:gravity="center"
+                android:layout_marginBottom="16dp"
+                android:text="@string/mundu"
+                android:textStyle="bold"
+                android:textSize="18sp" />
+            <TextView
+                android:id="@+id/pastaa"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:gravity="center"
+                android:text="@string/pasta"
+                android:textStyle="bold"
+                android:textSize="18sp" />
+
+            <ImageView
+                android:id="@+id/kateri"
+                android:layout_width="0dp"
+                android:layout_height="110dp"
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/teso"
+                android:src="@drawable/teso" />
+
+            <ImageView
+                android:id="@+id/kateri1"
+                android:layout_width="0dp"
+                android:layout_height="110dp"
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/ti"
+                android:src="@drawable/ti" />
+            <TextView
+                android:id="@+id/katerii"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:gravity="center"
+                android:layout_marginBottom="16dp"
+                android:text="@string/teso"
+                android:textStyle="bold"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/kateri11"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:gravity="center"
+                android:text="@string/ti"
+                android:textStyle="bold"
+                android:textSize="18sp" />
+
+        </GridLayout>
+
+    </LinearLayout>
+
+</ScrollView>
